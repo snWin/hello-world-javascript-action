@@ -1,2 +1,2 @@
 
-echo "my-script"
+echo "This is my-script.sh"
