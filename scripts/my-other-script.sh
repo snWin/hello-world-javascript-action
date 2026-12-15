@@ -1,2 +1,2 @@
 
-echo "my-other-script.sh"
+echo "This is my-other-script.sh"
